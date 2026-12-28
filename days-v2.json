@@ -1,0 +1,1472 @@
+[
+  {
+    "day": 1,
+    "topic": "What is Shift-Left Testing?",
+    "caption": "One missing ₹2,000 cap cost a startup lakhs during Diwali sale. Shift left = catch bugs before customers do. Comment 'SHIFT' for the checklist! #QATesting #ShiftLeft #SoftwareTesting #QualityAssurance #BeyondBugsQA",
+    "script": "Imagine losing ten lakhs in one hour because of a single missing coupon cap. It is like baking a giant wedding cake without ever tasting the dough—by the time you notice the salt is wrong, the whole cake is ruined. In QAMart, the Diwali fifty coupon gives fifty percent off, capped at two thousand rupees. A unit test catches a missing cap in one millisecond. In production, every big order bleeds real money. That is Shift-Left Testing: test earlier in the timeline and lower in the stack. Comment SHIFT for the Day 1 checklist, and follow Beyond Bugs QA for all thirty days.",
+    "scenes": [
+      [
+        "bars",
+        {
+          "badge": "COST OF A BUG",
+          "color": "#F87171",
+          "hook": "10x MORE EXPENSIVE",
+          "subtitle": "Found early vs. after launch",
+          "bars": [
+            [
+              "Req",
+              "₹0",
+              0.15,
+              "#4ADE80"
+            ],
+            [
+              "Unit",
+              "1ms",
+              0.3,
+              "#38BDF8"
+            ],
+            [
+              "Prod",
+              "10x",
+              0.95,
+              "#F87171"
+            ]
+          ],
+          "takeaway": "Taste the dough before baking"
+        }
+      ],
+      [
+        "compare",
+        {
+          "badge": "DIWALI50 STORY",
+          "color": "#4ADE80",
+          "hook": "ONE MISSING CAP",
+          "subtitle": "50% off capped at ₹2,000",
+          "good_title": "✅ UNIT TEST (1 ms)",
+          "good_desc": "Catches missing cap before push",
+          "bad_title": "❌ PRODUCTION",
+          "bad_desc": "Every order > ₹4,000 loses money",
+          "takeaway": "Shift left = earlier + lower"
+        }
+      ],
+      [
+        "pyramid",
+        {
+          "badge": "BEYOND BUGS QA",
+          "color": "#FACC15",
+          "hook": "SHIFT LEFT & DOWN",
+          "subtitle": "Cheapest layer that proves the rule",
+          "takeaway": "Comment 'SHIFT' for checklist"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 2,
+    "topic": "2 Ways to Shift Left",
+    "caption": "Most people think Shift-Left only means 'test earlier'. They miss the second half: test LOWER in the stack. Save this for your next QA interview! #ShiftLeft #QATesting #SoftwareEngineering #TestAutomation #QualityAssurance",
+    "script": "Most teams think Shift-Left just means inviting QA to more meetings. That is only half the story. Think of a restaurant kitchen: you check the ingredients before cooking—that is earlier in time. And you taste a spoonful of sauce instead of waiting to serve the whole plate—that is lower in the stack. In QA, shifting left means reviewing requirements before code exists, AND proving every rule with the smallest test possible—unit over API, API over UI. Save this before your next interview, and follow for Day three.",
+    "scenes": [
+      [
+        "flow",
+        {
+          "badge": "WAY #1 — TIME",
+          "color": "#38BDF8",
+          "hook": "EARLIER IN TIME",
+          "subtitle": "Check ingredients before cooking",
+          "steps": [
+            [
+              "1. Review Requirements",
+              "#38BDF8"
+            ],
+            [
+              "2. Spot Missing Flows",
+              "#A78BFA"
+            ],
+            [
+              "3. Write Scenarios Early",
+              "#4ADE80"
+            ]
+          ],
+          "takeaway": "Ask 'how will we test this?' upfront"
+        }
+      ],
+      [
+        "compare",
+        {
+          "badge": "WAY #2 — STACK",
+          "color": "#FACC15",
+          "hook": "LOWER IN THE STACK",
+          "subtitle": "Taste the spoonful, not the plate",
+          "good_title": "✅ SMALLEST LAYER",
+          "good_desc": "Unit test (ms) or API test",
+          "bad_title": "❌ EVERYTHING IN UI",
+          "bad_desc": "Slow, flaky browser tests",
+          "takeaway": "Save for your next QA interview"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 3,
+    "topic": "Why Shift Left? (Cost Table)",
+    "caption": "Editing 1 sentence in a doc takes 60 seconds. Fixing that same bug in production takes an on-call team and refunds. #QATesting #ShiftLeft #SoftwareTesting #DevOps #QualityAssurance",
+    "script": "A one-minute typo in a requirement doc turned into a midnight production fire. It is like spotting a loose screw on a blueprint versus discovering it while the airplane is already in the sky. In software, catching a flaw in requirements means editing one sentence with your BA. In a unit test, one dev fixes it in seconds. By production, you have angry customers, refunds, and incident reviews. Catch it on the blueprint, not in the sky. Follow Beyond Bugs QA for Day four.",
+    "scenes": [
+      [
+        "bars",
+        {
+          "badge": "DEFECT COST",
+          "color": "#F87171",
+          "hook": "EDIT A LINE vs REFUND",
+          "subtitle": "Same bug, different stage",
+          "bars": [
+            [
+              "Req",
+              "Doc",
+              0.15,
+              "#4ADE80"
+            ],
+            [
+              "Unit",
+              "Sec",
+              0.3,
+              "#38BDF8"
+            ],
+            [
+              "UI",
+              "Flaky",
+              0.65,
+              "#FACC15"
+            ],
+            [
+              "Prod",
+              "Loss",
+              0.98,
+              "#F87171"
+            ]
+          ],
+          "takeaway": "Fix it on the blueprint"
+        }
+      ],
+      [
+        "flow",
+        {
+          "badge": "BLAST RADIUS",
+          "color": "#A78BFA",
+          "hook": "WHO GETS PULLED IN?",
+          "subtitle": "Cost explodes with time",
+          "steps": [
+            [
+              "Req: BA + QA (1 min)",
+              "#4ADE80"
+            ],
+            [
+              "Unit: 1 Dev (seconds)",
+              "#38BDF8"
+            ],
+            [
+              "Prod: On-call + Refunds",
+              "#F87171"
+            ]
+          ],
+          "takeaway": "Share with a dev friend"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 4,
+    "topic": "Speed & Flakiness Ratio",
+    "caption": "A browser UI test is often 1,000x slower than a unit test checking the exact same rule. Fast tests get run often! #QATesting #Playwright #UnitTesting #ShiftLeft #Automation",
+    "script": "Why do developers skip running UI tests on their laptop? Because a browser test is often one thousand times slower than a unit test. It is like driving across the city just to check if your fridge light works, instead of opening the door. A unit test checks the rule in one millisecond with zero Docker or network. An E2E test takes up to thirty seconds and flakes on slow Wi-Fi. Fast tests get run on every save. Share this with someone fighting flaky pipelines!",
+    "scenes": [
+      [
+        "bars",
+        {
+          "badge": "SPEED RATIO",
+          "color": "#FACC15",
+          "hook": "1,000x FASTER FEEDBACK",
+          "subtitle": "Typical run time per test",
+          "bars": [
+            [
+              "Unit",
+              "1-10ms",
+              0.12,
+              "#4ADE80"
+            ],
+            [
+              "API",
+              "0.5-5s",
+              0.45,
+              "#38BDF8"
+            ],
+            [
+              "UI",
+              "5-30s",
+              0.95,
+              "#F87171"
+            ]
+          ],
+          "takeaway": "Fast tests run on every save"
+        }
+      ],
+      [
+        "compare",
+        {
+          "badge": "FLAKINESS",
+          "color": "#38BDF8",
+          "hook": "WHY UI TESTS FLAKE",
+          "subtitle": "Moving parts = false alarms",
+          "good_title": "✅ UNIT TEST",
+          "good_desc": "In memory. Zero network or Docker.",
+          "bad_title": "❌ E2E UI TEST",
+          "bad_desc": "Browser, timing, seed data, Wi-Fi",
+          "takeaway": "Share with a QA fighting flakes"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 5,
+    "topic": "Test Pyramid vs Ice-Cream Cone",
+    "caption": "If your CI takes 45 minutes and fails randomly, you probably have an Ice-Cream Cone—not a Test Pyramid. #TestPyramid #QATesting #ShiftLeft #SoftwareTesting #Playwright",
+    "script": "If your CI pipeline takes forty-five minutes and fails randomly, your test suite is upside down. You built an ice-cream cone instead of a test pyramid—heavy with slow UI tests on top and almost no unit tests at the bottom. A real pyramid stands firm: tons of fast unit tests at the base, some integration and API tests in the middle, and only a handful of critical E2E tests at the peak. Comment PYRAMID if you want to audit yours, and follow for Day six.",
+    "scenes": [
+      [
+        "pyramid",
+        {
+          "badge": "HEALTHY SHAPE",
+          "color": "#4ADE80",
+          "hook": "THE TEST PYRAMID",
+          "subtitle": "Wide fast base, slim UI peak",
+          "takeaway": "Solid base = fast, trusted CI"
+        }
+      ],
+      [
+        "compare",
+        {
+          "badge": "ANTI-PATTERN",
+          "color": "#F87171",
+          "hook": "FLIP YOUR CONE",
+          "subtitle": "Pyramid vs. Ice-Cream Cone",
+          "good_title": "✅ PYRAMID",
+          "good_desc": "Lots of unit tests, few UI tests",
+          "bad_title": "❌ ICE-CREAM CONE",
+          "bad_desc": "45-min flaky UI runs, tiny base",
+          "takeaway": "Comment 'PYRAMID' to audit yours"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 6,
+    "topic": "The 6 Test Layers Overview",
+    "caption": "Meet the 6 layers every modern QA must know: U • I • C • S • E • N. Bookmark this map! #QATesting #SystemDesign #SoftwareTesting #ShiftLeft #QualityAssurance",
+    "script": "Here is the six-layer map that senior QA engineers use in every system design interview: U, I, C, S, E, and N. Think of building a house. U is Unit—checking one brick. I is Integration—bricks with real cement and pipes. C is Contract—making sure the doors match the frames. S is System API—testing electricity and water with no paint. E is E2E UI—walking through the finished house. And N is Non-functional—earthquake testing for ten thousand guests. Bookmark this map and follow as we break down all six layers.",
+    "scenes": [
+      [
+        "flow",
+        {
+          "badge": "LOWER LAYERS",
+          "color": "#4ADE80",
+          "hook": "U • I • C",
+          "subtitle": "Bricks, cement, and door frames",
+          "steps": [
+            [
+              "U — Unit (Pure Logic)",
+              "#4ADE80"
+            ],
+            [
+              "I — Integration (Real DB)",
+              "#38BDF8"
+            ],
+            [
+              "C — Contract (API Shape)",
+              "#FACC15"
+            ]
+          ],
+          "takeaway": "Fast, isolated, cheap to run"
+        }
+      ],
+      [
+        "flow",
+        {
+          "badge": "HIGHER LAYERS",
+          "color": "#A78BFA",
+          "hook": "S • E • N",
+          "subtitle": "Wiring, walkthrough, and scale",
+          "steps": [
+            [
+              "S — System API (No UI)",
+              "#A78BFA"
+            ],
+            [
+              "E — E2E UI (Real Browser)",
+              "#F87171"
+            ],
+            [
+              "N — Non-Functional (Load)",
+              "#FACC15"
+            ]
+          ],
+          "takeaway": "Bookmark this 6-layer map"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 7,
+    "topic": "Unit Tests: Pure Logic",
+    "caption": "The simplest Shift-Left test: If you can prove the rule without starting Docker, put it in a Unit Test! #UnitTesting #QATesting #ShiftLeft #SoftwareEngineering #DevTips",
+    "script": "Why would you boot up ten Docker containers just to check two plus two? In QAMart, when a customer applies WELCOME10 on a sixty-nine thousand nine hundred rupee iPhone, ten percent is nearly seven thousand—but the cap is one thousand. That is pure math. Testing it through a browser takes twenty seconds and proves nothing extra about the formula. Remember this rule: if you can test it without starting Docker, write a unit test. Save this for your team, and follow for Day eight.",
+    "scenes": [
+      [
+        "flow",
+        {
+          "badge": "LAYER U — UNIT",
+          "color": "#4ADE80",
+          "hook": "NO DOCKER? UNIT TEST IT.",
+          "subtitle": "Pure logic in memory (1-10ms)",
+          "steps": [
+            [
+              "Input: ₹69,900 + WELCOME10",
+              "#38BDF8"
+            ],
+            [
+              "Function: evaluateCoupon()",
+              "#FACC15"
+            ],
+            [
+              "Output: ₹1,000 (Cap Applied)",
+              "#4ADE80"
+            ]
+          ],
+          "takeaway": "Zero Docker, network, or browser"
+        }
+      ],
+      [
+        "compare",
+        {
+          "badge": "QAMART EXAMPLE",
+          "color": "#38BDF8",
+          "hook": "UNIT vs UI FOR MATH",
+          "subtitle": "Stop wasting browser time",
+          "good_title": "✅ UNIT TEST",
+          "good_desc": "30 coupon cases in 50 ms",
+          "bad_title": "❌ BROWSER UI",
+          "bad_desc": "Login + search + cart × 30 times",
+          "takeaway": "Save this rule for your team"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 8,
+    "topic": "Boundaries & Rule Order",
+    "caption": "Bugs love edges! Test min-1, min, max, max+1—and verify which rejection error fires FIRST. #QATesting #BoundaryTesting #ShiftLeft #SoftwareTesting #QualityAssurance",
+    "script": "A single one-rupee difference broke an entire festival coupon campaign. Bugs do not hide in the middle—they live on the edges. In QAMart, DIWALI50 works at nine hundred ninety-nine rupees, giving a floored discount of four hundred ninety-nine. At nine hundred ninety-eight, it rejects with COUPON_MIN_SUBTOTAL. And if a coupon is both expired AND below the minimum? It must report COUPON_EXPIRED first. Save this edge-case rule before your next test plan!",
+    "scenes": [
+      [
+        "compare",
+        {
+          "badge": "BOUNDARY VALUES",
+          "color": "#FACC15",
+          "hook": "CHECK THE EDGES",
+          "subtitle": "DIWALI50 ₹1 difference test",
+          "good_title": "✅ ₹999 SUBTOTAL",
+          "good_desc": "Accepted → ₹499 discount (floor)",
+          "bad_title": "❌ ₹998 SUBTOTAL",
+          "bad_desc": "Rejected → COUPON_MIN_SUBTOTAL",
+          "takeaway": "Test min-1, min, max, max+1 in Unit"
+        }
+      ],
+      [
+        "flow",
+        {
+          "badge": "RULE ORDER",
+          "color": "#38BDF8",
+          "hook": "EXPIRED vs MIN SUBTOTAL",
+          "subtitle": "Which error wins first?",
+          "steps": [
+            [
+              "Expired AND below minimum",
+              "#F87171"
+            ],
+            [
+              "Check 1: Is it expired?",
+              "#FACC15"
+            ],
+            [
+              "Result: COUPON_EXPIRED first",
+              "#4ADE80"
+            ]
+          ],
+          "takeaway": "Save this edge-case rule"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 9,
+    "topic": "Regex & Thresholds",
+    "caption": "One leading zero in an Indian pincode blocked 400 checkout orders. Always test regex matrices in Layer U! #QATesting #ShiftLeft #Regex #SoftwareTesting #Automation",
+    "script": "One extra zero at the start of a pincode blocked four hundred checkout orders in one morning. Testing every format combination through a live UI form is painful, so nobody does it—and the edge cases slip right through. In Layer U, check pincode regex like five-six-zero-zero-three-eight versus zero-six-zero-zero-three-eight, and stock thresholds zero, five, and six, in milliseconds. Follow Beyond Bugs QA so zero edge cases escape.",
+    "scenes": [
+      [
+        "compare",
+        {
+          "badge": "CHECKOUT FAILURE",
+          "color": "#38BDF8",
+          "hook": "560038 vs 060038",
+          "subtitle": "One zero broke 400 orders",
+          "good_title": "✅ 560038 (VALID)",
+          "good_desc": "Matches ^[1-9][0-9]{5}$",
+          "bad_title": "❌ 060038 / 56003",
+          "bad_desc": "Rejected in 1 ms Unit test",
+          "takeaway": "Full format matrix belongs in Unit"
+        }
+      ],
+      [
+        "bars",
+        {
+          "badge": "THRESHOLDS",
+          "color": "#4ADE80",
+          "hook": "STOCK STATUS MAPPING",
+          "subtitle": "inventory view() logic",
+          "bars": [
+            [
+              "0",
+              "OOS",
+              0.15,
+              "#F87171"
+            ],
+            [
+              "5",
+              "LOW",
+              0.55,
+              "#FACC15"
+            ],
+            [
+              "6",
+              "IN",
+              0.9,
+              "#4ADE80"
+            ]
+          ],
+          "takeaway": "Zero edge cases escape Layer U"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 10,
+    "topic": "Component Integration",
+    "caption": "Mocking the database when testing SQL is like practicing swimming on a dry bed. Use Layer I! #IntegrationTesting #QATesting #ShiftLeft #SQL #Backend",
+    "script": "Mocking the database when you are testing SQL is like practicing swimming on a dry bed—you feel confident until you hit real water. Suppose QAMart limits each user to ten units of a product. A user adds six, then adds five more. Both requests pass the schema check alone, so a mocked unit test says green while production allows eleven! Layer I connects one real service to its real Postgres database to catch stored-state bugs. Follow for Day eleven.",
+    "scenes": [
+      [
+        "flow",
+        {
+          "badge": "LAYER I — INTEGRATION",
+          "color": "#38BDF8",
+          "hook": "DON'T MOCK THE SQL",
+          "subtitle": "1 service + its real database",
+          "steps": [
+            [
+              "Request 1: Add 6 → Stored = 6",
+              "#4ADE80"
+            ],
+            [
+              "Request 2: Add 5 → Total = 11",
+              "#FACC15"
+            ],
+            [
+              "Postgres Check → 422 LIMIT",
+              "#F87171"
+            ]
+          ],
+          "takeaway": "Real DB catches stored-state bugs"
+        }
+      ],
+      [
+        "compare",
+        {
+          "badge": "HARD RULE R1",
+          "color": "#A78BFA",
+          "hook": "REAL DB vs MOCKED",
+          "subtitle": "Swimming in water vs. dry bed",
+          "good_title": "✅ INTEGRATION (Real DB)",
+          "good_desc": "Proves cumulative limit across calls",
+          "bad_title": "❌ MOCKED UNIT TEST",
+          "bad_desc": "Passes even if SQL query is wrong",
+          "takeaway": "Never mock the thing you test"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 11,
+    "topic": "Concurrency & Race Conditions",
+    "caption": "Two customers clicked 'Buy Now' on the last iPhone at the exact same millisecond. Both got charged! Here's how Layer I stops it. #Concurrency #QATesting #ShiftLeft #Database #SystemDesign",
+    "script": "Two customers clicked Buy Now on the very last iPhone at the exact same millisecond—and both got charged. It is like two people grabbing the last movie ticket at the counter at the same time. A browser test cannot reliably trigger that race condition, and a mocked unit test hides the database lock. You prove it in Layer I against real Postgres using atomic updates and row locks so only one buyer wins. Share this with your backend team, and follow for Day twelve.",
+    "scenes": [
+      [
+        "compare",
+        {
+          "badge": "RACE CONDITION",
+          "color": "#F87171",
+          "hook": "2 BUYERS. 1 IPHONE.",
+          "subtitle": "Same millisecond checkout",
+          "good_title": "✅ BUYER A (WINS)",
+          "good_desc": "Atomic UPDATE succeeds (1 → 0)",
+          "bad_title": "❌ BUYER B (BLOCKED)",
+          "bad_desc": "WHERE available >= 1 returns 0",
+          "takeaway": "Never oversell in production"
+        }
+      ],
+      [
+        "flow",
+        {
+          "badge": "HARD RULE R4",
+          "color": "#FACC15",
+          "hook": "REAL DB LOCKS",
+          "subtitle": "Proved in Layer I",
+          "steps": [
+            [
+              "Fire 2 concurrent requests",
+              "#38BDF8"
+            ],
+            [
+              "Postgres applies row lock",
+              "#A78BFA"
+            ],
+            [
+              "Assert exactly 1 succeeds",
+              "#4ADE80"
+            ]
+          ],
+          "takeaway": "Share with your backend team"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 12,
+    "topic": "Redis Cache & Idempotency",
+    "caption": "Ever updated a product price and the old price kept showing up? Or double-clicked Pay and got charged twice? Layer I catches both. #Redis #Idempotency #QATesting #ShiftLeft #Backend",
+    "script": "Have you ever updated a product price and watched the old price keep showing up? Or double-clicked Pay and worried about being charged twice? Both bugs live right inside Layer I. With real Redis, you verify cache MISS, then HIT, and confirm a price update clears the stale cache. With a real Postgres unique constraint, sending the same Idempotency-Key twice replays the first order instead of charging again. Save this before your next API test suite!",
+    "scenes": [
+      [
+        "flow",
+        {
+          "badge": "STALE CACHE BUG",
+          "color": "#38BDF8",
+          "hook": "MISS → HIT → INVALIDATE",
+          "subtitle": "Product service + real Redis",
+          "steps": [
+            [
+              "1st Read → Cache MISS (DB)",
+              "#FACC15"
+            ],
+            [
+              "2nd Read → Cache HIT (Fast)",
+              "#4ADE80"
+            ],
+            [
+              "Price Update → Cache Cleared",
+              "#F87171"
+            ]
+          ],
+          "takeaway": "No stale prices for customers"
+        }
+      ],
+      [
+        "compare",
+        {
+          "badge": "DOUBLE-CLICK PAY",
+          "color": "#A78BFA",
+          "hook": "IDEMPOTENCY KEY",
+          "subtitle": "Unique DB constraint protection",
+          "good_title": "✅ 1ST CALL (201)",
+          "good_desc": "Creates order + saves key",
+          "bad_title": "🔁 2ND CALL (200 REPLAY)",
+          "bad_desc": "Returns original order safely",
+          "takeaway": "Save before your next API suite"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 13,
+    "topic": "Contract Testing",
+    "caption": "Backend renamed 1 word at 5 PM. Checkout crashed at 2 AM. Contract testing stops this in 50ms! #ContractTesting #Microservices #QATesting #ShiftLeft #API",
+    "script": "Backend renamed one single word at five PM, and checkout crashed at two AM. They changed paymentId to payment_id without telling the Order team. It is like changing a power plug shape without telling the phone maker—neither side knows until nothing fits. Layer C, Contract Testing, locks the exact field names and status codes between consumer and provider, catching breaks in fifty milliseconds before deploy. Follow Beyond Bugs QA for Day fourteen.",
+    "scenes": [
+      [
+        "flow",
+        {
+          "badge": "2 AM CRASH STORY",
+          "color": "#FACC15",
+          "hook": "1 WORD BROKE CHECKOUT",
+          "subtitle": "Consumer ↔ Provider contract",
+          "steps": [
+            [
+              "Order expects: { paymentId }",
+              "#38BDF8"
+            ],
+            [
+              "Payment sends: { payment_id }",
+              "#F87171"
+            ],
+            [
+              "Contract Test: FAILS IN 50ms",
+              "#4ADE80"
+            ]
+          ],
+          "takeaway": "Stop breaking changes before deploy"
+        }
+      ],
+      [
+        "compare",
+        {
+          "badge": "LAYER C — CONTRACT",
+          "color": "#4ADE80",
+          "hook": "CONTRACT vs E2E",
+          "subtitle": "Catch mismatches instantly",
+          "good_title": "✅ CONTRACT (10-100ms)",
+          "good_desc": "Verifies exact API shape",
+          "bad_title": "❌ FULL E2E (30s)",
+          "bad_desc": "Fails late with vague UI error",
+          "takeaway": "Two teams, one verified contract"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 14,
+    "topic": "System API (E2E No UI)",
+    "caption": "Stop confusing 'End-to-End' with 'Clicking buttons in a browser'. Layer S proves all services work together in under 2 seconds! #APITesting #SystemTesting #QATesting #ShiftLeft #Microservices",
+    "script": "Stop confusing End-to-End with clicking buttons in a browser. Testing a multi-service checkout through the UI is like hiring a driver just to test if the engine turns on. Layer S—System API testing—calls the real gateway across Cart, Inventory, Payment, Order, RabbitMQ, and Notification with zero UI. If the browser adds nothing to what you are proving, use Layer S and get feedback ten times faster. Follow for Day fifteen.",
+    "scenes": [
+      [
+        "flow",
+        {
+          "badge": "LAYER S — SYSTEM API",
+          "color": "#A78BFA",
+          "hook": "E2E ≠ CLICKING BUTTONS",
+          "subtitle": "Full flow over HTTP (0.5-5s)",
+          "steps": [
+            [
+              "Gateway → Cart & Inventory",
+              "#38BDF8"
+            ],
+            [
+              "Payment → Order Service",
+              "#FACC15"
+            ],
+            [
+              "RabbitMQ → Notification",
+              "#4ADE80"
+            ]
+          ],
+          "takeaway": "Hard Rule R6: Scope over browser"
+        }
+      ],
+      [
+        "compare",
+        {
+          "badge": "SPEED & CLARITY",
+          "color": "#38BDF8",
+          "hook": "SYSTEM API vs E2E UI",
+          "subtitle": "Skip the UI when you can",
+          "good_title": "✅ SYSTEM API (0.5-5s)",
+          "good_desc": "Proves services cooperate cleanly",
+          "bad_title": "❌ UI CLICKING (30s)",
+          "bad_desc": "Slow when UI isn't being tested",
+          "takeaway": "Save UI for what users see"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 15,
+    "topic": "Distributed Failures",
+    "caption": "What if RabbitMQ crashes right after a customer clicks Pay? Test distributed failures in Layer S with fault injection—never blind sleeps! #DistributedSystems #QATesting #ShiftLeft #SystemDesign #Backend",
+    "script": "What happens if your email broker crashes the exact second a customer pays? They should never lose their order—just like when a courier truck breaks down, your receipt is still safe at the store until it arrives later. With Layer S fault injection, you shut down RabbitMQ mid-checkout, confirm the order still succeeds, and poll until the email arrives via the outbox pattern once the broker returns. Never use hardcoded sleeps—always poll. Follow for Day sixteen.",
+    "scenes": [
+      [
+        "flow",
+        {
+          "badge": "FAULT INJECTION",
+          "color": "#F87171",
+          "hook": "BROKER DOWN AT CHECKOUT",
+          "subtitle": "Outbox pattern recovery (Layer S)",
+          "steps": [
+            [
+              "Order Saved + Outbox Written",
+              "#4ADE80"
+            ],
+            [
+              "RabbitMQ Down → Queued",
+              "#FACC15"
+            ],
+            [
+              "Broker Back → Email Delivered",
+              "#38BDF8"
+            ]
+          ],
+          "takeaway": "Hard Rule R5: Distributed faults = S"
+        }
+      ],
+      [
+        "compare",
+        {
+          "badge": "HARD RULE R9",
+          "color": "#A78BFA",
+          "hook": "POLLING vs SLEEP",
+          "subtitle": "How to assert async emails",
+          "good_title": "✅ POLL UNTIL READY",
+          "good_desc": "Fast, reliable, exits on success",
+          "bad_title": "❌ FIXED sleep(10000)",
+          "bad_desc": "Wastes time and still flakes",
+          "takeaway": "Never use blind sleeps in QA"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 16,
+    "topic": "E2E UI: Keep It Small",
+    "caption": "Should you delete ALL your E2E UI tests? No! Keep single-digit UI tests focused purely on the money journey. #E2E #Playwright #QATesting #ShiftLeft #Automation",
+    "script": "If you delete every single E2E UI test, a broken Checkout button can still kill your revenue while every API test passes green. Think of E2E tests like a store's final security camera at the front door—you don't need one on every shelf, just on the cash register. Keep Layer E in single digits per feature: focus on the money journey—search, cart, one coupon, pay, and confirmation. Save this rule for your automation strategy, and follow for Day seventeen.",
+    "scenes": [
+      [
+        "flow",
+        {
+          "badge": "LAYER E — E2E UI",
+          "color": "#F87171",
+          "hook": "AUTOMATE THE CASH REGISTER",
+          "subtitle": "The 1 critical money path",
+          "steps": [
+            [
+              "Search → Add to Cart",
+              "#38BDF8"
+            ],
+            [
+              "Apply WELCOME10 → Pay",
+              "#FACC15"
+            ],
+            [
+              "Confirmation Screen Shown",
+              "#4ADE80"
+            ]
+          ],
+          "takeaway": "Hard Rule R7: Single-digit E2E"
+        }
+      ],
+      [
+        "compare",
+        {
+          "badge": "UI SCOPE",
+          "color": "#4ADE80",
+          "hook": "WHAT STAYS IN UI?",
+          "subtitle": "Keep it lean and high-value",
+          "good_title": "✅ KEEP IN E2E UI",
+          "good_desc": "Money journey & visible error state",
+          "bad_title": "❌ MOVE DOWN TO U/I",
+          "bad_desc": "30 coupon math & regex combos",
+          "takeaway": "Save for your automation strategy"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 17,
+    "topic": "Non-Functional (Load/Perf)",
+    "caption": "Everything passed in QA… until 10,000 Diwali shoppers hit checkout at midnight! That's why Layer N matters. #PerformanceTesting #QATesting #ShiftLeft #k6 #DevOps",
+    "script": "Everything passed in QA—until ten thousand Diwali shoppers hit checkout at midnight and the site went completely dark. Functional tests only check if one person can walk across a bridge. Layer N checks if the bridge holds ten thousand people at once. You measure throughput, p95 latency, and error rate under realistic load before launch day—not while customers are tweeting about your crash. Follow Beyond Bugs QA for Day eighteen.",
+    "scenes": [
+      [
+        "bars",
+        {
+          "badge": "DIWALI MIDNIGHT CRASH",
+          "color": "#FACC15",
+          "hook": "10,000 USERS AT 12:00 AM",
+          "subtitle": "When functional tests aren't enough",
+          "bars": [
+            [
+              "Normal",
+              "200",
+              0.2,
+              "#4ADE80"
+            ],
+            [
+              "Peak",
+              "3k",
+              0.55,
+              "#FACC15"
+            ],
+            [
+              "Diwali",
+              "10k",
+              0.95,
+              "#F87171"
+            ]
+          ],
+          "takeaway": "Test the bridge under full weight"
+        }
+      ],
+      [
+        "flow",
+        {
+          "badge": "LAYER N METRICS",
+          "color": "#38BDF8",
+          "hook": "WHAT TO MEASURE",
+          "subtitle": "Performance before release day",
+          "steps": [
+            [
+              "Throughput (req/sec)",
+              "#4ADE80"
+            ],
+            [
+              "p95 / p99 Latency",
+              "#FACC15"
+            ],
+            [
+              "Error Rate < 0.1%",
+              "#38BDF8"
+            ]
+          ],
+          "takeaway": "Shift load tests before launch"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 18,
+    "topic": "The 6-Step Decision Procedure",
+    "caption": "The 6 questions senior QAs ask in EVERY test planning meeting (and interview!). Save this cheat sheet. #QATesting #ShiftLeft #TestStrategy #SoftwareTesting #QualityAssurance",
+    "script": "Ever freeze in an interview when someone asks: where should this test live? Senior QAs ask these six questions in order and stop at the very first yes. One: pure logic? Unit. Two: real DB or cache in one service? Integration. Three: API shape between two services? Contract. Four: multiple services or faults? System API. Five: browser UX? E2E UI. Six: scale? Non-functional. Save this six-step cheat sheet right now!",
+    "scenes": [
+      [
+        "flow",
+        {
+          "badge": "INTERVIEW CHEAT SHEET",
+          "color": "#4ADE80",
+          "hook": "STOP AT THE FIRST YES",
+          "subtitle": "Questions 1–3 (Lower Layers)",
+          "steps": [
+            [
+              "Q1: Pure logic? → Unit (U)",
+              "#4ADE80"
+            ],
+            [
+              "Q2: 1 service + DB? → Int (I)",
+              "#38BDF8"
+            ],
+            [
+              "Q3: API shape? → Contract (C)",
+              "#FACC15"
+            ]
+          ],
+          "takeaway": "Always check the lowest layer first"
+        }
+      ],
+      [
+        "flow",
+        {
+          "badge": "QUESTIONS 4–6",
+          "color": "#A78BFA",
+          "hook": "HIGHER LAYERS",
+          "subtitle": "Only when lower can't prove it",
+          "steps": [
+            [
+              "Q4: Multi-service? → Sys API (S)",
+              "#A78BFA"
+            ],
+            [
+              "Q5: Browser UX? → E2E UI (E)",
+              "#F87171"
+            ],
+            [
+              "Q6: Load/scale? → Perf (N)",
+              "#FACC15"
+            ]
+          ],
+          "takeaway": "Save before your next interview"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 19,
+    "topic": "Hard Rules R1–R5",
+    "caption": "5 non-negotiable Shift-Left Hard Rules (R1–R5) to stop flaky suites and false green builds. #QATesting #ShiftLeft #SoftwareEngineering #TestAutomation #QualityAssurance",
+    "script": "Here is why most test suites give teams a false sense of security: they break the first five Shift-Left hard rules. R1: Don't mock SQL or locks you are testing. R2: Never dump a full business rule matrix into the UI. R3: Put every boundary and null value at the lowest layer. R4: Concurrency needs a real datastore. And R5: Distributed failures belong in System API, not a brittle browser test. Follow for rules six through ten.",
+    "scenes": [
+      [
+        "flow",
+        {
+          "badge": "HARD RULES R1–R3",
+          "color": "#38BDF8",
+          "hook": "NO MORE FALSE GREENS",
+          "subtitle": "Shift-Left guardrails",
+          "steps": [
+            [
+              "R1: Don't mock SQL / locks",
+              "#4ADE80"
+            ],
+            [
+              "R2: No full rule matrix in UI",
+              "#FACC15"
+            ],
+            [
+              "R3: Boundaries go lowest (U/I)",
+              "#38BDF8"
+            ]
+          ],
+          "takeaway": "Honest tests catch real defects"
+        }
+      ],
+      [
+        "compare",
+        {
+          "badge": "HARD RULES R4–R5",
+          "color": "#A78BFA",
+          "hook": "CONCURRENCY & FAULTS",
+          "subtitle": "Where tough bugs hide",
+          "good_title": "R4: REAL DATASTORE",
+          "good_desc": "'Exactly one wins' → Layer I",
+          "bad_title": "R5: FAULT INJECTION",
+          "bad_desc": "Timeouts & broker down → Layer S",
+          "takeaway": "Follow for Hard Rules R6–R10"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 20,
+    "topic": "Hard Rules R6–R10",
+    "caption": "The #1 golden rule when debating test layers with your team: R10 — when unsure, pick the LOWER layer! #QATesting #ShiftLeft #Automation #SoftwareTesting #TechTips",
+    "script": "Whenever two engineers argue over where a test belongs, quote Hard Rule R10: when unsure between two layers, pick the lower one. Pair it with R6: skip the browser if it adds nothing. R7: keep E2E UI in single digits. R8: test single-endpoint auth in Layer I. And R9: poll for async results instead of using blind sleeps. Save all ten rules—your test suite will thank you. Follow for Day twenty-one.",
+    "scenes": [
+      [
+        "flow",
+        {
+          "badge": "HARD RULES R6–R8",
+          "color": "#4ADE80",
+          "hook": "KEEP E2E LEAN",
+          "subtitle": "Smart layer discipline",
+          "steps": [
+            [
+              "R6: Prefer S over E without UI",
+              "#38BDF8"
+            ],
+            [
+              "R7: Single-digit E2E per feature",
+              "#FACC15"
+            ],
+            [
+              "R8: Single-endpoint auth = I",
+              "#A78BFA"
+            ]
+          ],
+          "takeaway": "Less browser = faster CI"
+        }
+      ],
+      [
+        "compare",
+        {
+          "badge": "GOLDEN RULE R10",
+          "color": "#FACC15",
+          "hook": "WHEN UNSURE, GO LOWER",
+          "subtitle": "Settle team debates fast",
+          "good_title": "R9: POLLING > SLEEP",
+          "good_desc": "Never use hardcoded waits",
+          "bad_title": "R10: PICK LOWER LAYER",
+          "bad_desc": "Note what higher layer adds",
+          "takeaway": "Save all 10 Shift-Left rules"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 21,
+    "topic": "Complementary vs Duplicate",
+    "caption": "Testing the same rule in Unit, API, AND UI doesn't triple your quality—it triples your maintenance! #QATesting #ShiftLeft #TestStrategy #Automation #QualityAssurance",
+    "script": "Checking the exact same rule in Unit, API, and UI does not triple your quality—it just triples your maintenance. Overlap is only healthy when it is complementary: Unit proves the discount math, while UI proves the number shows on screen. If a higher layer repeats the lower layer's matrix, that is a partial duplicate—trim it to one case. If it adds zero new proof, delete it. Follow for the real QAMart coupon case study tomorrow!",
+    "scenes": [
+      [
+        "flow",
+        {
+          "badge": "OVERLAP VERDICTS",
+          "color": "#38BDF8",
+          "hook": "STOP TRIPLE TESTING",
+          "subtitle": "3 ways to judge overlap",
+          "steps": [
+            [
+              "✅ Complementary → Keep both",
+              "#4ADE80"
+            ],
+            [
+              "⚠️ Partial Duplicate → Trim UI to 1",
+              "#FACC15"
+            ],
+            [
+              "❌ Pure Duplicate → Delete higher",
+              "#F87171"
+            ]
+          ],
+          "takeaway": "Each layer must add unique proof"
+        }
+      ],
+      [
+        "compare",
+        {
+          "badge": "GOLDEN RULE",
+          "color": "#4ADE80",
+          "hook": "WHO OWNS THE MATRIX?",
+          "subtitle": "1/3 the maintenance cost",
+          "good_title": "✅ LOWEST LAYER",
+          "good_desc": "Owns the FULL matrix of cases",
+          "bad_title": "⚠️ HIGHER LAYERS",
+          "bad_desc": "Run 1 representative case only",
+          "takeaway": "Tomorrow: 30 UI tests → 1"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 22,
+    "topic": "Coupon Overlap Case Study",
+    "caption": "How we turned 30 slow, flaky UI coupon tests into 30 millisecond Unit tests + 1 clean UI check. #QATesting #ShiftLeft #CaseStudy #Playwright #Automation",
+    "script": "Here is how Shift-Left turns thirty flaky UI tests into one clean check. In QAMart, six rejection codes times five coupons equals thirty cases. Running all thirty in a browser wastes ten minutes every build. Instead, shift all thirty into Unit tests—they finish in fifty milliseconds. Use one API test to verify rollback leaves no order created, and keep just one UI test to confirm the error shows on screen. Comment CASE for this breakdown, and follow for Day twenty-three.",
+    "scenes": [
+      [
+        "bars",
+        {
+          "badge": "SHIFT-LEFT WIN",
+          "color": "#4ADE80",
+          "hook": "30 UI TESTS → 1 UI TEST",
+          "subtitle": "QAMart coupon case study",
+          "bars": [
+            [
+              "Unit",
+              "30",
+              0.95,
+              "#4ADE80"
+            ],
+            [
+              "API",
+              "1",
+              0.25,
+              "#38BDF8"
+            ],
+            [
+              "UI",
+              "1",
+              0.15,
+              "#F87171"
+            ]
+          ],
+          "takeaway": "Full matrix low, 1 check high"
+        }
+      ],
+      [
+        "flow",
+        {
+          "badge": "EACH LAYER'S JOB",
+          "color": "#FACC15",
+          "hook": "ZERO WASTED TESTS",
+          "subtitle": "Unique value per layer",
+          "steps": [
+            [
+              "U: All 30 codes & caps (50ms)",
+              "#4ADE80"
+            ],
+            [
+              "S: Invalid coupon = no order",
+              "#38BDF8"
+            ],
+            [
+              "E: Error visible on screen",
+              "#A78BFA"
+            ]
+          ],
+          "takeaway": "Comment 'CASE' for breakdown"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 23,
+    "topic": "5 Shift-Left Mistakes",
+    "caption": "Myth: 'Shift-Left means developers do all the testing.' Reality: QA owns the scenario design and layer strategy! #QATesting #ShiftLeft #QualityEngineering #SoftwareTesting #TechTips",
+    "script": "I hear this myth all the time: Shift-Left means QA is replaced by developers. Completely false. Developers may write the unit test code, but QA still owns the scenario design and the layer decision. Watch out for the other four traps too: mocking the DB in SQL tests, checking math in the UI, deleting all E2E tests, and tripling the same matrix across layers. Next up: how to teach Claude Code all of these rules!",
+    "scenes": [
+      [
+        "compare",
+        {
+          "badge": "MYTH vs REALITY",
+          "color": "#F87171",
+          "hook": "QA STILL OWNS THE PLAN",
+          "subtitle": "Biggest Shift-Left mistake",
+          "good_title": "✅ REALITY",
+          "good_desc": "QA owns scenarios & test layers",
+          "bad_title": "❌ MYTH",
+          "bad_desc": "'Shift-Left = only devs test'",
+          "takeaway": "QA leads quality strategy"
+        }
+      ],
+      [
+        "flow",
+        {
+          "badge": "AVOID THESE 4",
+          "color": "#FACC15",
+          "hook": "TEAM TRAPS",
+          "subtitle": "Check if you do any of these",
+          "steps": [
+            [
+              "Mocking the DB in SQL tests",
+              "#F87171"
+            ],
+            [
+              "Checking coupon math in UI",
+              "#FACC15"
+            ],
+            [
+              "Zero E2E or triple matrices",
+              "#A78BFA"
+            ]
+          ],
+          "takeaway": "Tomorrow: Claude Code AI for QA!"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 24,
+    "topic": "Claude Code Skills for QA",
+    "caption": "I stopped repeating my QA rules in every AI prompt—I saved them in 2 SKILL.md files inside GitHub! #ClaudeCode #AIinQA #QATesting #ShiftLeft #Automation",
+    "script": "I got tired of re-explaining my QA rules to AI every single day—so I taught Claude Code my playbook in two files. Inside your repo's dot-claude skills folder, you add two markdown files: qamart-requirements holds all numbered requirements, and shift-left-testing holds the exact U-I-C-S-E-N layer rules and pyramid format. Now every teammate gets consistent, senior-level test plans on demand. Follow for the exact two-prompt workflow tomorrow!",
+    "scenes": [
+      [
+        "flow",
+        {
+          "badge": "CLAUDE CODE SKILLS",
+          "color": "#A78BFA",
+          "hook": "TAUGHT AI IN 2 FILES",
+          "subtitle": "Reusable .claude/skills/ setup",
+          "steps": [
+            [
+              ".claude/skills/qamart-requirements",
+              "#38BDF8"
+            ],
+            [
+              ".claude/skills/shift-left-testing",
+              "#FACC15"
+            ],
+            [
+              "Consistent QA plans on demand",
+              "#4ADE80"
+            ]
+          ],
+          "takeaway": "Version-control your QA brain"
+        }
+      ],
+      [
+        "compare",
+        {
+          "badge": "PROMPT vs SKILL",
+          "color": "#4ADE80",
+          "hook": "STOP RE-EXPLAINING",
+          "subtitle": "Generic chat vs. repo skills",
+          "good_title": "✅ CLAUDE SKILL.md",
+          "good_desc": "Hard rules baked into your repo",
+          "bad_title": "❌ BLANK CHAT",
+          "bad_desc": "AI guesses random test layers",
+          "takeaway": "Tomorrow: the 2-prompt workflow"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 25,
+    "topic": "2-Prompt Shift-Left Workflow",
+    "caption": "From raw requirements to a full layered test plan + overlap matrix in 2 prompts with Claude Code! #ClaudeCode #AIinQA #QATesting #ShiftLeft #PromptEngineering",
+    "script": "Watch how a raw requirement doc becomes a complete layered test plan in two prompts. Don't ask AI to do everything in one giant prompt—it skips edge cases. Prompt one: generate numbered test scenarios traced to requirements, with no layers yet. Prompt two: apply the shift-left-testing skill to assign U-I-C-S-E-N, flag overlaps, and print the pyramid summary. Then you step in as the QA strategist to review. Comment AI for the prompt template!",
+    "scenes": [
+      [
+        "flow",
+        {
+          "badge": "2-PROMPT PIPELINE",
+          "color": "#38BDF8",
+          "hook": "DOCS → LAYERED PLAN",
+          "subtitle": "Hands-on with Claude Code",
+          "steps": [
+            [
+              "Prompt 1: Scenarios + Req IDs",
+              "#38BDF8"
+            ],
+            [
+              "Prompt 2: Layers + overlap table",
+              "#FACC15"
+            ],
+            [
+              "Output: Full Pyramid Summary",
+              "#4ADE80"
+            ]
+          ],
+          "takeaway": "Comment 'AI' for prompt template"
+        }
+      ],
+      [
+        "compare",
+        {
+          "badge": "WHY 2 STEPS?",
+          "color": "#A78BFA",
+          "hook": "SEPARATE THINKING",
+          "subtitle": "Better coverage, fewer misses",
+          "good_title": "✅ 2-STEP FLOW",
+          "good_desc": "Full scenarios first, then layers",
+          "bad_title": "❌ 1 GIANT PROMPT",
+          "bad_desc": "Skips edge cases & mixes rules",
+          "takeaway": "Human QA reviews & owns the plan"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 26,
+    "topic": "AI Pyramid Auditing",
+    "caption": "Point Claude Code at your old `tests/ui` folder and uncover bloated tests in 30 seconds! #AIinQA #ClaudeCode #TestPyramid #QATesting #ShiftLeft",
+    "script": "Inherited a messy repo with hundreds of slow UI tests? Point Claude Code at your tests folder and audit it in thirty seconds. It maps every existing test in tests/ui and tests/api to its ideal layer, catches duplicated business rules, and hands you a hit-list of slow browser tests you can shift straight down to unit or integration. Save hours of manual triage. Follow Beyond Bugs QA for Day twenty-seven.",
+    "scenes": [
+      [
+        "compare",
+        {
+          "badge": "REPO AUDIT",
+          "color": "#FACC15",
+          "hook": "AUDIT IN 30 SECONDS",
+          "subtitle": "Spot Ice-Cream Cones fast",
+          "good_title": "✅ AFTER AUDIT",
+          "good_desc": "Lean pyramid, zero duplicates",
+          "bad_title": "❌ BEFORE AUDIT",
+          "bad_desc": "Bloat hidden in tests/ui & api",
+          "takeaway": "Feed existing tests into the skill"
+        }
+      ],
+      [
+        "pyramid",
+        {
+          "badge": "TARGET SHAPE",
+          "color": "#4ADE80",
+          "hook": "SHIFT SCENARIOS DOWN",
+          "subtitle": "From slow CI to fast feedback",
+          "takeaway": "Review AI picks with human judgment"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 27,
+    "topic": "Shift-Left in GitHub Actions",
+    "caption": "Stop making developers wait 30 minutes for Playwright on every pull request! Map your layers in GitHub Actions. #GitHubActions #CICD #QATesting #ShiftLeft #DevOps",
+    "script": "Stop making developers wait thirty minutes for Playwright just to merge a one-line typo fix. Map your Shift-Left layers straight into GitHub Actions lanes. On every pull request, run fast Unit tests in ten seconds. On merge to main, run Integration and Contract tests against Docker. Save full Playwright E2E and load tests for nightly or staging runs. Developers stay fast, quality stays high. Follow for Day twenty-eight.",
+    "scenes": [
+      [
+        "flow",
+        {
+          "badge": "GITHUB ACTIONS CI",
+          "color": "#38BDF8",
+          "hook": "FAIL FAST ON EVERY PR",
+          "subtitle": "Map layers to pipeline lanes",
+          "steps": [
+            [
+              "On PR: Unit Tests (10 sec)",
+              "#4ADE80"
+            ],
+            [
+              "On Merge: Integration + Contract",
+              "#FACC15"
+            ],
+            [
+              "Nightly: E2E UI + Load (N)",
+              "#A78BFA"
+            ]
+          ],
+          "takeaway": "Never block PRs with 30-min UI runs"
+        }
+      ],
+      [
+        "bars",
+        {
+          "badge": "FEEDBACK SPEED",
+          "color": "#4ADE80",
+          "hook": "CI STAGE RUNTIME",
+          "subtitle": "Keep the PR lane blazing fast",
+          "bars": [
+            [
+              "PR (U)",
+              "10s",
+              0.15,
+              "#4ADE80"
+            ],
+            [
+              "Merge",
+              "3m",
+              0.45,
+              "#FACC15"
+            ],
+            [
+              "Night",
+              "20m",
+              0.9,
+              "#F87171"
+            ]
+          ],
+          "takeaway": "Fast PR checks = happy devs"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 28,
+    "topic": "GitHub Copilot + PR Reviews",
+    "caption": "Let AI act as your tireless first reviewer—catching missing null checks and flaky waits before QA pulls the branch! #GitHubCopilot #AIinQA #CodeReview #QATesting #ShiftLeft",
+    "script": "What if bugs were caught on the pull request before QA even opened the staging URL? With GitHub Copilot or Claude reviewing diffs automatically, AI flags missing null checks, off-by-one boundaries, and hardcoded sleeps inside Playwright tests. Think of AI as your tireless first reviewer—freeing you up to hunt complex business risks and real user pain. Follow Beyond Bugs QA for Day twenty-nine.",
+    "scenes": [
+      [
+        "compare",
+        {
+          "badge": "AI PR REVIEW",
+          "color": "#A78BFA",
+          "hook": "AI CATCHES EDGE CASES",
+          "subtitle": "Reviewing diffs on GitHub",
+          "good_title": "✅ AI PR CHECK",
+          "good_desc": "Flags null checks & flaky sleeps",
+          "bad_title": "❌ NO REVIEW",
+          "bad_desc": "Bugs found days later in QA",
+          "takeaway": "Shift left all the way to the PR"
+        }
+      ],
+      [
+        "flow",
+        {
+          "badge": "HUMAN + AI QA",
+          "color": "#4ADE80",
+          "hook": "BETTER TOGETHER",
+          "subtitle": "Divide and conquer",
+          "steps": [
+            [
+              "AI flags missing boundaries",
+              "#38BDF8"
+            ],
+            [
+              "AI spots flaky waits in tests",
+              "#FACC15"
+            ],
+            [
+              "QA owns UX & business risks",
+              "#4ADE80"
+            ]
+          ],
+          "takeaway": "AI speeds up, QA guides"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 29,
+    "topic": "Smart Playwright Architecture",
+    "caption": "Why do Playwright tests break after a harmless CSS update? Fix it with these 3 habits! #Playwright #QATesting #TestAutomation #ShiftLeft #WebDev",
+    "script": "Ever had twenty Playwright tests turn red just because someone changed a CSS button color? Kill that flakiness with three simple habits. First, use role-based locators like getByRole instead of brittle CSS classes or XPaths. Second, use page.route to mock five-hundred errors in seconds without touching the backend. Third, turn on Trace Viewer so every failure gives you a time-travel replay. Save this for your repo, and follow for our Day thirty finale!",
+    "scenes": [
+      [
+        "compare",
+        {
+          "badge": "PLAYWRIGHT LOCATORS",
+          "color": "#38BDF8",
+          "hook": "ZERO FLAKY LOCATORS",
+          "subtitle": "Survive harmless CSS tweaks",
+          "good_title": "✅ getByRole('button')",
+          "good_desc": "Finds elements like a real user",
+          "bad_title": "❌ .btn-blue-mt-2 / XPath",
+          "bad_desc": "Breaks on minor UI styling",
+          "takeaway": "Use Trace Viewer for time-travel debug"
+        }
+      ],
+      [
+        "flow",
+        {
+          "badge": "3 PRO HABITS",
+          "color": "#4ADE80",
+          "hook": "PLAYWRIGHT DONE RIGHT",
+          "subtitle": "Layer E best practices",
+          "steps": [
+            [
+              "1. Role-based locators",
+              "#4ADE80"
+            ],
+            [
+              "2. page.route() error mocks",
+              "#FACC15"
+            ],
+            [
+              "3. Trace Viewer on failure",
+              "#38BDF8"
+            ]
+          ],
+          "takeaway": "Fast, readable, reliable E2E"
+        }
+      ]
+    ]
+  },
+  {
+    "day": 30,
+    "topic": "2026 QA Automation Roadmap",
+    "caption": "Day 30 Finale! Save & pin this 4-step roadmap to go from Manual QA to AI-Ready Quality Engineer. #QARoadmap #QATesting #ShiftLeft #Playwright #AIinQA",
+    "script": "Manual QA is not dying—it is evolving, and you just completed thirty days of staying ahead of the curve. Here is your four-step roadmap to become an AI-ready QA engineer. One: master Shift-Left, the six test layers, and real SQL. Two: build sharp API and Playwright skills without flaky locators. Three: wire layered pipelines in GitHub Actions. Four: use Claude Code skills and AI PR reviewers to scale ten times faster. Save this roadmap, share it with a QA friend, and follow Beyond Bugs QA for what is next!",
+    "scenes": [
+      [
+        "flow",
+        {
+          "badge": "DAY 30 FINALE",
+          "color": "#FACC15",
+          "hook": "MANUAL → AI-READY QA",
+          "subtitle": "Your 4-step career roadmap",
+          "steps": [
+            [
+              "1. Shift-Left + U/I/C/S/E/N + SQL",
+              "#4ADE80"
+            ],
+            [
+              "2. API Testing + Playwright",
+              "#38BDF8"
+            ],
+            [
+              "3. GitHub Actions CI/CD",
+              "#FACC15"
+            ]
+          ],
+          "takeaway": "Save & share with a QA friend"
+        }
+      ],
+      [
+        "compare",
+        {
+          "badge": "STEP 4: AI SCALE",
+          "color": "#A78BFA",
+          "hook": "LEVEL UP WITH AI",
+          "subtitle": "Your superpower in QA",
+          "good_title": "✅ AI-READY QA",
+          "good_desc": "Claude Skills + PR checks + strategy",
+          "bad_title": "💾 SAVE THIS SERIES",
+          "bad_desc": "Revisit all 30 days anytime",
+          "takeaway": "Follow @beyondbugs.qa for more!"
+        }
+      ]
+    ]
+  }
+]
