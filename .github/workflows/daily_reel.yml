@@ -1,0 +1,48 @@
+name: Daily QA Reel Publisher
+
+on:
+  schedule:
+    # 04:00 UTC = 9:30 AM IST daily
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+    inputs:
+      day_number:
+        description: 'Day number to publish (1-30)'
+        required: false
+        default: ''
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Publish Today's Reel
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          START_DATE: "2026-12-29"
+          MANUAL_DAY: ${{ github.event.inputs.day_number }}
+          BASE_URL: "https://github.com/YOUR_USER/YOUR_REPO/releases/download/v1"
+        run: |
+          python -c "
+          import os, datetime
+          from publish_reel import publish_reel
+
+          if os.environ.get('MANUAL_DAY'):
+              day = int(os.environ['MANUAL_DAY'])
+          else:
+              start = datetime.date.fromisoformat(os.environ['START_DATE'])
+              day = (datetime.date.today() - start).days + 1
+
+          if 1 <= day <= 30:
+              url = f\"{os.environ['BASE_URL']}/day{day:02d}_reel.mp4\"
+              publish_reel(day, url)
+          else:
+              print(f'Day {day} is outside 1-30. Skipping.')
+          "
