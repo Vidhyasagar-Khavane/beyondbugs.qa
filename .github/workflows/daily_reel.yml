@@ -28,7 +28,7 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           START_DATE: "2026-12-29"
           MANUAL_DAY: ${{ github.event.inputs.day_number }}
-          BASE_URL: "https://github.com/YOUR_USER/YOUR_REPO/releases/download/v1"
+          BASE_URL: "https://github.com/Vidhyasagar-Khavane/beyondbugs.qa/releases/download/v1"
         run: |
           python -c "
           import os, datetime
